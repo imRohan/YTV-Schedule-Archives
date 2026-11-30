@@ -1,6 +1,7 @@
 name: Fetch New Schedules
 
 on:
+  workflow_dispatch:
   schedule:
     - cron: '0 6 */3 * *'
       timezone: 'America/New_York'
