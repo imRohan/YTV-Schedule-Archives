@@ -3,7 +3,7 @@ name: Update Channel Schedule
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 1 * * *'
+    - cron: '17 4 * * *'
       timezone: 'America/New_York'
 
 jobs:
